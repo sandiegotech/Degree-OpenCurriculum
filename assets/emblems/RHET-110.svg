@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="">
+<rect width="400" height="300" fill="#FCFBF8"/>
+<polyline points="75.0,70.0 305.0,70.0" fill="none" stroke="#101C2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<polyline points="75.0,102.0 325.0,102.0" fill="none" stroke="#101C2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<polyline points="75.0,134.0 275.0,134.0" fill="none" stroke="#A8842C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="75.0,166.0 325.0,166.0" fill="none" stroke="#101C2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<polyline points="75.0,198.0 315.0,198.0" fill="none" stroke="#101C2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<polyline points="75.0,230.0 225.0,230.0" fill="none" stroke="#101C2C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+</svg>

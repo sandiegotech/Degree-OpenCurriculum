@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="">
+<rect width="400" height="300" fill="#234E70"/>
+<polyline points="200.0,52.0 124.0,104.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.0,104.0 86.0,156.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="86.0,156.0 67.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="67.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="86.0,156.0 105.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="86.0" cy="156.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="124.0,104.0 162.0,156.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="162.0,156.0 143.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="143.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="162.0,156.0 181.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="181.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="162.0" cy="156.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="124.0" cy="104.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="200.0,52.0 276.0,104.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="276.0,104.0 238.0,156.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="238.0,156.0 219.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="219.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="238.0,156.0 257.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="257.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="238.0" cy="156.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="276.0,104.0 314.0,156.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="314.0,156.0 295.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="295.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<polyline points="314.0,156.0 333.0,208.0" fill="none" stroke="#FCFBF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="333.0" cy="208.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="314.0" cy="156.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="276.0" cy="104.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="200.0" cy="52.0" r="7.0" fill="#234E70" stroke="#FCFBF8" stroke-width="2.2"/>
+<circle cx="257.0" cy="208.0" r="7" fill="#D4B968"/>
+</svg>

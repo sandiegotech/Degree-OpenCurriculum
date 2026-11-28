@@ -13,27 +13,157 @@
   <meta name="description" content="Four years, one day at a time. Begin at Day 0; the Path tells you what comes next, and your Notebook keeps every answer. Open to everyone, ten minutes a day.">
   <!-- Set the signed-in class before first paint so the marketing home never flashes. -->
   <script>try{if(localStorage.getItem('sdit:profile')&&(localStorage.getItem('sdit:session')||localStorage.getItem('sdit:cookie-session')))document.documentElement.className+=' sdit-authed';}catch(e){}</script>
-  <link rel="stylesheet" href="assets/site.css?v=f12bf5f62b" />
+  <link rel="stylesheet" href="assets/site.css?v=3915b6913c" />
   <script src="assets/js/site-paths.js?v=9dfed823ff" defer></script>
   <script src="assets/js/includes.js?v=2783b50173" defer></script>
 </head>
-<body class="start-page">
-  <div data-include="/partials/header.html?v=8e66c387a8"></div>
+<body class="start-page charter-page">
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
 
   <main id="main">
-    <div class="frame sdit-marketing">
+    <div class="sdit-marketing">
 
-      <!-- The learn front door: browse the open courseware, or sign in.
-           The institutional pitch lives on sandiegotech.org. -->
-      <section class="learn-entry rise">
-        <p class="eyebrow">The Curriculum · Open Courseware</p>
-        <h1>Four years, one day <em>at a time</em>.</h1>
-        <p class="learn-entry-sub">Every course and lesson is open to read, no account needed. Begin at Day 0 and the Path tells you what comes next. Your answers are kept in your Portfolio; sign in to keep them on every device.</p>
-        <div class="learn-entry-actions">
-          <a class="learn-cta" href="/begin/">Begin →</a>
-          <a class="learn-cta learn-cta--ghost" href="/courses/index.html">Browse the courses</a>
+      <!-- The learn front door. The institutional pitch lives on sandiegotech.org;
+           this page says what the curriculum is and where to start. -->
+      <section class="lhero">
+        <div class="frame lhero-grid">
+          <div class="lhero-text">
+            <p class="lhero-eyebrow">The Curriculum · Open courseware</p>
+            <h1>Four years, one day <em>at a time</em>.</h1>
+            <p class="lhero-sub">A whole four-year degree, written out as daily lessons. Each day takes about ten minutes to read and ends with one question. Everything is open, and no account is needed.</p>
+            <div class="lhero-actions">
+              <a class="lbtn lbtn--gold" href="/begin/">Begin at Day 0 →</a>
+              <a class="lbtn lbtn--line" href="/courses/index.html">Browse the courses</a>
+            </div>
+            <p class="lhero-meta"><a href="/curriculum/index.html">How the degree is built</a> · <a href="/curriculum/day-by-day.html">See the whole Path</a> · <button class="learn-link" type="button" data-sdit-signin>Sign in</button></p>
+          </div>
+          <div class="lhero-mosaic" aria-hidden="true"><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/HUM-101.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/MATH-110.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/CS-210.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/WKSP-201.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/PHYS-110.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/ART-320.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/MATH-120.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/SIG-301.svg" alt="" width="400" height="300" /><img referrerpolicy="no-referrer" loading="lazy" src="/assets/emblems/CAP-402.svg" alt="" width="400" height="300" /></div>
         </div>
-        <p class="learn-entry-meta"><a href="/begin/#commitment">Read the Commitment</a> &nbsp;·&nbsp; <a href="/curriculum/day-by-day.html">See the whole Path</a> &nbsp;·&nbsp; <button class="learn-link" type="button" data-sdit-signin>Sign in</button></p>
+      </section>
+
+      <section class="lsec">
+        <div class="frame">
+          <p class="lkicker">How it works</p>
+          <h2 class="ltitle">Read a day. Answer a question. Make something.</h2>
+          <ol class="lsteps">
+            <li><span class="lstep-n">1</span><h3>Read today's page</h3><p>Five courses run side by side, one page each per week. A page takes about ten minutes and opens that week's work.</p></li>
+            <li><span class="lstep-n">2</span><h3>Answer its question</h3><p>Every day ends with one question. You answer it in your own words, on the page.</p></li>
+            <li><span class="lstep-n">3</span><h3>Make the thing</h3><p>Every course ends in something you made: an essay, a film, a program, a board. It goes into your Portfolio.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lsec lsec--tint" id="start">
+        <div class="frame">
+          <p class="lkicker">Start here · Semester 1</p>
+          <h2 class="ltitle">Five courses. Day 1 of each is open now.</h2>
+          <div class="lcards lcards--5">
+          <a class="lcard" href="/courses/HUM-101/index.html">
+            <img referrerpolicy="no-referrer" loading="lazy" class="lcard-art" src="/assets/emblems/HUM-101.svg" alt="" width="400" height="300" />
+            <span class="lcard-kicker">HUM 101</span>
+            <span class="lcard-title">The Ancient World</span>
+            <span class="lcard-text">The oldest stories we have are survival manuals for being human, and they are still about you.</span>
+          </a>
+          <a class="lcard" href="/courses/MATH-110/index.html">
+            <img referrerpolicy="no-referrer" loading="lazy" class="lcard-art" src="/assets/emblems/MATH-110.svg" alt="" width="400" height="300" />
+            <span class="lcard-kicker">MATH 110</span>
+            <span class="lcard-title">The Mathematics of Motion</span>
+            <span class="lcard-text">Calculus is the mathematics of change, and you already have the intuition — every drop-in, every braking point, every fading swell is a derivative you can feel.</span>
+          </a>
+          <a class="lcard" href="/courses/PHYS-110/index.html">
+            <img referrerpolicy="no-referrer" loading="lazy" class="lcard-art" src="/assets/emblems/PHYS-110.svg" alt="" width="400" height="300" />
+            <span class="lcard-kicker">PHYS 110</span>
+            <span class="lcard-title">How Things Move</span>
+            <span class="lcard-text">Forces, energy, and momentum, learned where they actually live — on the wave, the ramp, and the road.</span>
+          </a>
+          <a class="lcard" href="/courses/CS-110/index.html">
+            <img referrerpolicy="no-referrer" loading="lazy" class="lcard-art" src="/assets/emblems/CS-110.svg" alt="" width="400" height="300" />
+            <span class="lcard-kicker">CS 110</span>
+            <span class="lcard-title">Speaking to Machines</span>
+            <span class="lcard-text">Code is the most literal language ever invented — the machine does exactly what you say, which is how you find out what you actually said.</span>
+          </a>
+          <a class="lcard" href="/courses/WKSP-101/index.html">
+            <img referrerpolicy="no-referrer" loading="lazy" class="lcard-art" src="/assets/emblems/WKSP-101.svg" alt="" width="400" height="300" />
+            <span class="lcard-kicker">WKSP 101</span>
+            <span class="lcard-title">The Workshop</span>
+            <span class="lcard-text">The bottega — the room where mastery is transmitted through making.</span>
+          </a>
+          </div>
+          <p class="lnote">New days are released each Monday from January 4, 2027. <a href="/curriculum/schedule.html">See what a week looks like →</a></p>
+        </div>
+      </section>
+
+      <section class="lsec">
+        <div class="frame">
+          <p class="lkicker">The whole degree</p>
+          <h2 class="ltitle">Eight threads, carried across four years.</h2>
+          <div class="threads">
+          <a class="thread" href="/courses/index.html#canon">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/HUM-101.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">The Canon</span>
+            <span class="thread-note">A text + a film + an album, every unit, all eight semesters.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#math-science">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/MATH-110.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">Mathematics &amp; Science</span>
+            <span class="thread-note">Physical before formal — the ocean, the ramp, the studio.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#computation">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/CS-110.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">Computation &amp; Intelligent Systems</span>
+            <span class="thread-note">Code and AI as a native medium; unassisted exams keep it honest.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#rhetoric">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/RHET-110.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">Rhetoric &amp; Epistemics</span>
+            <span class="thread-note">Writing with force; knowing what&#x27;s true.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#signal">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/SIG-101.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">Culture &amp; Signal</span>
+            <span class="thread-note">One unit per year — how music, images, scenes, and signals move.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#workshop">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/WKSP-101.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">The Workshop</span>
+            <span class="thread-note">Every semester, a project team that ships.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#field-capstone">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/FLD-301.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">Field Term &amp; Capstone</span>
+            <span class="thread-note">A real organization in Year 3; a defended original work in Year 4.</span>
+          </a>
+          <a class="thread" href="/courses/index.html#depth">
+            <img referrerpolicy="no-referrer" src="/assets/emblems/CS-310.svg" alt="" width="400" height="300" loading="lazy" />
+            <span class="thread-name">The Depths</span>
+            <span class="thread-note">Eight studios; your concentration prescribes four — the Crossing adds one from outside it.</span>
+          </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="lband">
+        <div class="frame lband-grid">
+          <div>
+            <p class="lkicker">The Portfolio</p>
+            <h2 class="ltitle">Everything you write and make is kept.</h2>
+            <p class="lband-text">Your answers and the things you make collect into a Portfolio: one highlight from every course, and how your thinking changed over the years. It stays on your device unless you sign in.</p>
+            <div class="lhero-actions">
+              <a class="lbtn lbtn--gold" href="/portfolio/demo/">See a sample portfolio →</a>
+              <a class="lbtn lbtn--line" href="/portfolio/">Open yours</a>
+            </div>
+          </div>
+          <div class="lbook" aria-hidden="true">
+            <div class="lbook-page lbook-page--back"></div>
+            <div class="lbook-page">
+              <span class="lbook-k">The Short Edition</span>
+              <span class="lbook-name">Your name</span>
+              <img referrerpolicy="no-referrer" src="/assets/emblems/HUM-101.svg" alt="" width="400" height="300" loading="lazy" />
+              <span class="lbook-k">HUM 101 · The made thing</span>
+              <span class="lbook-line"></span><span class="lbook-line"></span><span class="lbook-line lbook-line--short"></span>
+            </div>
+          </div>
+        </div>
       </section>
 
     </div>

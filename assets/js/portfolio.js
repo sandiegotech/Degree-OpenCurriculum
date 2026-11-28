@@ -464,16 +464,52 @@
     return out.join("");
   }
 
+  // The Portfolio before anything is in it: what it is, how it fills, and the
+  // five courses of the first semester, whose made things it will hold first.
+  function firstVisit() {
+    var first = Object.keys(MAP.courses).filter(function (d) { return MAP.courses[d].semester === 1; });
+    var shelf = first.map(function (d) {
+      var c = MAP.courses[d];
+      return '<a href="/courses/' + esc(d) + '/index.html"><img src="/assets/emblems/' + esc(d) + '.svg" alt="" width="400" height="300" loading="lazy">' +
+        "<span>" + esc(c.name) + "</span><small>" + esc(c.made) + "</small></a>";
+    }).join("");
+    return '<div class="pf-first">' +
+      "<div>" +
+        "<h2>Nothing here yet. This is what it becomes.</h2>" +
+        '<p class="pf-first-lede">Your Portfolio is the record of the degree in your own words and work. It fills as you go, and it is yours to print, download, or publish.</p>' +
+        '<ul class="pf-fills">' +
+          "<li><span>Day 0</span>The Commitment, and your first answers to three questions.</li>" +
+          "<li><span>Each day</span>One answer, to the question that day ends with.</li>" +
+          "<li><span>Each course</span>One highlight: the thing you made, with the work itself.</li>" +
+          "<li><span>Each semester</span>The gate: five questions, looking back.</li>" +
+        "</ul>" +
+        '<div class="pf-first-actions">' +
+          '<a class="lbtn lbtn--ink" href="/begin/">Begin at Day 0 →</a>' +
+          '<a class="lbtn lbtn--ghost" href="/portfolio/demo/">See a sample portfolio</a>' +
+        "</div>" +
+        '<p class="pf-first-more">Want your name on it first? <button type="button" data-pf-show-controls>Set up the title page</button></p>' +
+      "</div>" +
+      '<div class="lbook" aria-hidden="true">' +
+        '<div class="lbook-page lbook-page--back"></div>' +
+        '<div class="lbook-page">' +
+          '<span class="lbook-k">The Short Edition</span>' +
+          '<span class="lbook-name">Your name</span>' +
+          (first.length ? '<img src="/assets/emblems/' + esc(first[0]) + '.svg" alt="" width="400" height="300">' : "") +
+          '<span class="lbook-k">One highlight from every course</span>' +
+          '<span class="lbook-line"></span><span class="lbook-line"></span><span class="lbook-line lbook-line--short"></span>' +
+        "</div>" +
+      "</div>" +
+    "</div>" +
+    (shelf ? '<div class="pf-shelf"><p class="pf-shelf-title">What the first semester puts in it</p><div class="pf-shelf-row">' + shelf + "</div></div>" : "");
+  }
+
   function render() {
     var root = document.getElementById("portfolio-root");
     if (!root) return;
     var isPublic = document.body.getAttribute("data-portfolio-mode") === "public";
     var html;
     if (!countAll()) {
-      html = '<div class="pf-empty-start"><p>Nothing written yet.</p>' +
-        '<p>Your Portfolio fills as you go: the Commitment and three questions on <a href="/begin/">Day 0</a>, ' +
-        "an answer on each day, one highlight per course on its course page, and the gates at the end of each semester.</p>" +
-        '<p><a href="/portfolio/demo/">See a sample portfolio →</a></p></div>';
+      html = isPublic ? '<div class="pf-empty-start"><p>Nothing written yet.</p></div>' : firstVisit();
     } else if (state.edition === "volumes") {
       html = titlePage("Volume " + ROMAN[state.volume]) + volume(state.volume);
     } else if (state.edition === "expanded") {
@@ -482,6 +518,12 @@
       html = shortEdition(isPublic);
     }
     root.innerHTML = html;
+    // Until there is something to show, the editions and the title-page form
+    // stay out of the way; the first-visit screen can bring them back.
+    var empty = !countAll() && !isPublic && !state.showControls;
+    document.body.classList.toggle("pf-is-empty", empty);
+    var more = root.querySelector("[data-pf-show-controls]");
+    if (more) more.addEventListener("click", function () { state.showControls = true; render(); });
     fillTexts();
 
     Array.prototype.forEach.call(document.querySelectorAll("[data-edition]"), function (b) {

@@ -125,7 +125,7 @@ def render_page(public: bool = False) -> str:
       <div class="frame">
         <span class="page-header__eyebrow">The Portfolio</span>
         <h1 class="page-header__title">{'A published <em>portfolio.</em>' if public else 'What you wrote, and what you <em>made.</em>'}</h1>
-        <p class="page-header__meta">{'shared by its author · read only' if public else 'who you are · one highlight from every course · the days behind each · how the Question changed'}</p>
+        <p class="page-header__meta">{'shared by its author · read only' if public else 'who you are · one highlight from every course · how your thinking changed'}</p>
       </div>
     </header>
 

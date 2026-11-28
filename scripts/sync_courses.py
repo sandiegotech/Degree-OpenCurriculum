@@ -358,6 +358,9 @@ def sync_catalog_page(catalog) -> int:
                 name = f"{name} · Semester {c.get('semester')}"
             frame = " · ".join(x.title() for x in c.get("concentrations", [])) if depth else ""
             why = " ".join(str(c.get("description", "")).split())
+            # The card carries the first sentence; the course page has the rest.
+            m = re.match(r"(.+?[.!?])(\s|$)", why)
+            lead = m.group(1) if m else why
             ends = " ".join(str(c.get("artifact", "")).split())
             units = c.get("units")
             meta = " · ".join(x for x in (
@@ -365,17 +368,21 @@ def sync_catalog_page(catalog) -> int:
                 f'Semester {c.get("semester")}' if c.get("semester") else "",
                 frame) if x)
             items.append(
-                f'            <li class="cat-course" id="{_esc(c["dir"])}">\n'
-                f'              <a class="cat-head" href="/courses/{c["dir"]}/index.html"><span class="cat-code">{_esc(c["code"])}</span>'
+                f'            <li class="course-card" id="{_esc(c["dir"])}">\n'
+                f'              <a class="course-card-head" href="/courses/{c["dir"]}/index.html">'
+                f'<img class="course-emblem" src="/assets/emblems/{c["dir"]}.svg" alt="" width="400" height="300" loading="lazy" />'
+                f'<span class="cat-code">{_esc(c["code"])}</span>'
                 f'<strong>{_esc(name)}</strong>{f"<small>{_esc(formal)}</small>" if formal else ""}</a>\n'
-                f'              <p class="cat-why">{_esc(why)}</p>\n'
+                f'              <p class="cat-why">{_esc(lead)}</p>\n'
                 + (f'              <p class="cat-ends"><span>You make</span> {_esc(ends)}</p>\n' if ends else "")
                 + f'              <p class="cat-meta">{_esc(meta)} · {_status_tag(c)}</p>\n'
                 f'            </li>')
         parts.append(
-            f'          <h3 id="{_esc(t["id"])}">{_esc(t["name"])}</h3>\n'
-            f'          <p class="cat-thread-note">{_esc(t.get("note", ""))}</p>\n'
-            f'          <ul class="cat-list">\n'
+            f'          <div class="thread-head" id="{_esc(t["id"])}">\n'
+            f'            <h3>{_esc(t["name"])}</h3>\n'
+            f'            <p class="cat-thread-note">{_esc(t.get("note", ""))}</p>\n'
+            f'          </div>\n'
+            f'          <ul class="course-grid">\n'
             + "\n".join(items) +
             '\n          </ul>\n')
     body = "\n".join(parts)

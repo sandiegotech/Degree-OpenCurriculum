@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="">
+<rect width="400" height="300" fill="#234E70"/>
+<polyline points="90.0,62.0 240.0,62.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.0,92.0 234.0,92.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.0,122.0 294.0,122.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.0,152.0 248.0,152.0" fill="none" stroke="#D4B968" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="158.0,182.0 288.0,182.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="124.0,212.0 204.0,212.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="90.0,242.0 150.0,242.0" fill="none" stroke="#FCFBF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="72.0,62.0 72.0,242.0" fill="none" stroke="#FCFBF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</svg>

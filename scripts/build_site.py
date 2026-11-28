@@ -493,6 +493,9 @@ def main(argv: list[str] | None = None) -> int:
     review_grade.write_pages(write_file, OUT)
 
     # The Portfolio (and /notebook/, which points into it).
+    # One emblem per course, for the home page, the course list and the Portfolio.
+    import draw_emblems
+    draw_emblems.write_all()
     import portfolio
     portfolio.write_all(write_file, OUT)
     # The sample portfolio of a fictional learner, at /portfolio/demo/.
